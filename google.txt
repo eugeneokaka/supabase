@@ -1,0 +1,5 @@
+        how to intergrate sign in with google
+1 .create a project in google cloud console
+it kinda a long proccess
+2 go to authentication in supabase and enable it the is a url you will see a url called Callback URL (for OAuth) copy this and 
+go back to google cloud console and add this to url redirect 
